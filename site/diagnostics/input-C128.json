@@ -1,0 +1,769 @@
+{
+  "source": "C/WFTS-C-20261223-210840.mkv",
+  "volumes": [
+    {
+      "id": "C128",
+      "source": "C/WFTS-C-20261223-210840.mkv",
+      "start": 0
+    }
+  ],
+  "segments": [
+    {
+      "id": 479,
+      "name": "Call-20261223-210934-619.mkv",
+      "start": 53.895,
+      "end": 499.928
+    }
+  ],
+  "rounds": [
+    [
+      824,
+      830,
+      "雨后的阳光",
+      "Setting Off"
+    ]
+  ],
+  "matched": [
+    {
+      "episode": "C128",
+      "volume": "C128",
+      "source": "C/WFTS-C-20261223-210840.mkv",
+      "offset": 0,
+      "call": 479,
+      "number": 824,
+      "wav": "20261223-211016-049-4c723028.wav",
+      "text": "You built a station! What did you write in your notebook today?",
+      "queued": 95.347,
+      "start": 95.573,
+      "end": 99.012,
+      "similarity": 0.998633,
+      "active": [
+        95.71,
+        98.62
+      ],
+      "lag": 27517,
+      "base": 95,
+      "samples": 165040,
+      "round": "雨后的阳光",
+      "card": "Setting Off",
+      "mic": 90.705,
+      "send": 99.036,
+      "change": "station 后的感叹号变成句号。历史还多了一整句 I wrote a book today. 玩家录音里没有这句话。",
+      "history": {
+        "raw": "You built a station. What did you write in your notebook today? I wrote a book today.",
+        "at": 550,
+        "rawSource": "C/WFTS-C-20261223-210840.mkv",
+        "rawTime": 550,
+        "hcall": null,
+        "seenIn": "C128"
+      },
+      "reply": "她答了植物和土壤，接着问 Alice 的书写了什么。",
+      "localOnly": false,
+      "state": "用词有变化",
+      "replyOnlyInHistory": false
+    },
+    {
+      "episode": "C128",
+      "volume": "C128",
+      "source": "C/WFTS-C-20261223-210840.mkv",
+      "offset": 0,
+      "call": 479,
+      "number": 825,
+      "wav": "20261223-211056-222-15fb63d7.wav",
+      "text": "It's about you, Stella. A scientist on Gaia, and a space cat who prefers Earth's gravity.",
+      "queued": 135.521,
+      "start": 135.732,
+      "end": 141.546,
+      "similarity": 0.932871,
+      "active": [
+        135.85,
+        141.14
+      ],
+      "lag": 35160,
+      "base": 135,
+      "samples": 278448,
+      "localOffsets": [
+        {
+          "samples": 0,
+          "windows": 49
+        },
+        {
+          "samples": 589,
+          "windows": 7
+        }
+      ],
+      "shift": {
+        "rate": 48000,
+        "delay": 589,
+        "ms": 12.271,
+        "gapStart": 140.528708,
+        "gapEnd": 140.540979,
+        "rms": [
+          0.016793,
+          0.007295,
+          0.026261
+        ],
+        "early": {
+          "from": 0,
+          "to": 4.77,
+          "r": 0.998899
+        },
+        "late": {
+          "from": 4.83,
+          "to": 5.801,
+          "r": 0.999818
+        },
+        "adjusted": 135.7325,
+        "tail": 141.545771
+      },
+      "round": "雨后的阳光",
+      "card": "Setting Off",
+      "mic": 130.834,
+      "send": 141.615,
+      "change": "Stella 后的句号变成逗号，Gaia 后的逗号消失了。",
+      "history": {
+        "raw": "It's about you, Stella, a scientist on Gaia and a space cat who prefers Earth's gravity.",
+        "at": 546,
+        "rawSource": "C/WFTS-C-20261223-210840.mkv",
+        "rawTime": 546,
+        "hcall": null,
+        "seenIn": "C128"
+      },
+      "reply": "她笑说自己爬岩石倒是像只猫。她和太空猫都经历了些什么？",
+      "localOnly": false,
+      "state": "标点或大小写",
+      "replyOnlyInHistory": false
+    },
+    {
+      "episode": "C128",
+      "volume": "C128",
+      "source": "C/WFTS-C-20261223-210840.mkv",
+      "offset": 0,
+      "call": 479,
+      "number": 826,
+      "wav": "20261223-211143-015-cb8c121a.wav",
+      "text": "She leads you through the fog to the sea. You count crabs together. She eats one.",
+      "queued": 182.31,
+      "start": 182.534,
+      "end": 187.384,
+      "similarity": 0.997527,
+      "active": [
+        182.63,
+        186.98
+      ],
+      "lag": 25608,
+      "base": 182,
+      "samples": 232844,
+      "round": "雨后的阳光",
+      "card": "Setting Off",
+      "mic": 177.668,
+      "send": 187.444,
+      "change": "与通话历史一致。",
+      "history": {
+        "raw": "She leads you through the fog to the sea. You count crabs together. She eats one.",
+        "at": 537,
+        "rawSource": "C/WFTS-C-20261223-210840.mkv",
+        "rawTime": 537,
+        "hcall": null,
+        "seenIn": "C128"
+      },
+      "reply": "Stella 说会冲猫哈气，拦住它。又问它叫什么，会什么本领。",
+      "localOnly": false,
+      "state": "一致",
+      "replyOnlyInHistory": false
+    },
+    {
+      "episode": "C128",
+      "volume": "C128",
+      "source": "C/WFTS-C-20261223-210840.mkv",
+      "offset": 0,
+      "call": 479,
+      "number": 827,
+      "wav": "20261223-211237-051-4e3a2b7e.wav",
+      "text": "Her name's Echo. When she purrs beside your radio, I can hear it on Earth.",
+      "queued": 236.346,
+      "start": 236.563,
+      "end": 241.118,
+      "similarity": 0.996772,
+      "active": [
+        236.69,
+        240.71
+      ],
+      "lag": 27030,
+      "base": 236,
+      "samples": 218640,
+      "round": "雨后的阳光",
+      "card": "Setting Off",
+      "mic": 231.51,
+      "send": 241.191,
+      "change": "与通话历史一致。",
+      "history": {
+        "raw": "Her name's Echo. When she purrs beside your radio, I can hear it on Earth.",
+        "at": 528,
+        "rawSource": "C/WFTS-C-20261223-210840.mkv",
+        "rawTime": 528,
+        "hcall": null,
+        "seenIn": "C128"
+      },
+      "reply": "Stella 想象着 Echo 的小脸贴近收音机，又问 Alice 想给世界留下什么。",
+      "localOnly": false,
+      "state": "一致",
+      "replyOnlyInHistory": false
+    },
+    {
+      "episode": "C128",
+      "volume": "C128",
+      "source": "C/WFTS-C-20261223-210840.mkv",
+      "offset": 0,
+      "call": 479,
+      "number": 828,
+      "wav": "20261223-211447-984-bf6b62e2.wav",
+      "text": "I'd leave a recording of us, for someone eating dinner alone. Thank you for keeping me company, Stella.",
+      "queued": 367.278,
+      "start": 367.501,
+      "end": 373.598,
+      "similarity": 0.997852,
+      "active": [
+        367.64,
+        373.19
+      ],
+      "lag": 72045,
+      "base": 366,
+      "samples": 292656,
+      "round": "雨后的阳光",
+      "card": "Setting Off",
+      "mic": 363.159,
+      "send": 373.667,
+      "change": "us 后少了逗号。",
+      "history": {
+        "raw": "I'd leave a recording of us for someone eating dinner alone. Thank you for keeping me company, Stella.",
+        "at": 533,
+        "rawSource": "C/WFTS-C-20261223-210840.mkv",
+        "rawTime": 533,
+        "hcall": null,
+        "seenIn": "C128"
+      },
+      "reply": "她说，知道有人在那儿，哪怕只有声音，也会很不一样。",
+      "localOnly": false,
+      "state": "标点或大小写",
+      "replyOnlyInHistory": false
+    },
+    {
+      "episode": "C128",
+      "volume": "C128",
+      "source": "C/WFTS-C-20261223-210840.mkv",
+      "offset": 0,
+      "call": 479,
+      "number": 829,
+      "wav": "20261223-211532-091-0f771d6d.wav",
+      "text": "Leave a page from your notebook. Draw those glowing plants, sign your name, and put a little paw print beside it for Echo.",
+      "queued": 411.387,
+      "start": 411.601,
+      "end": 418.738,
+      "similarity": 0.90559,
+      "active": [
+        411.72,
+        418.34
+      ],
+      "lag": 28831,
+      "base": 411,
+      "samples": 342062,
+      "localOffsets": [
+        {
+          "samples": -538,
+          "windows": 4
+        },
+        {
+          "samples": 0,
+          "windows": 67
+        }
+      ],
+      "shift": {
+        "rate": 48000,
+        "delay": 538,
+        "ms": 11.208,
+        "gapStart": 412.061458,
+        "gapEnd": 412.072667,
+        "rms": [
+          0.052239,
+          0.001308,
+          0.03605
+        ],
+        "early": {
+          "from": 0,
+          "to": 0.43,
+          "r": 0.999689
+        },
+        "late": {
+          "from": 0.49,
+          "to": 7.126291666666667,
+          "r": 0.997578
+        },
+        "adjusted": 411.600646,
+        "tail": 418.738146
+      },
+      "round": "雨后的阳光",
+      "card": "Setting Off",
+      "mic": 406.407,
+      "send": 418.798,
+      "change": "历史把 Echo 写成了小写的 echo。",
+      "history": {
+        "raw": "Leave a page from your notebook. Draw those glowing plants, sign your name, and put a little paw print beside it for echo.",
+        "at": 525,
+        "rawSource": "C/WFTS-C-20261223-210840.mkv",
+        "rawTime": 525,
+        "hcall": null,
+        "seenIn": "C128"
+      },
+      "reply": "她说或许可以用小涂鸦代替 Echo 的签名。",
+      "localOnly": false,
+      "state": "标点或大小写",
+      "replyOnlyInHistory": false
+    },
+    {
+      "episode": "C128",
+      "volume": "C128",
+      "source": "C/WFTS-C-20261223-210840.mkv",
+      "offset": 0,
+      "call": 479,
+      "number": 830,
+      "wav": "20261223-211631-667-49a5d17b.wav",
+      "text": "Sunshine after rain. I'll think of you and that little paw print every time. I'm so glad we met, my friend. Goodbye, Stella.",
+      "queued": 470.968,
+      "start": 471.181,
+      "end": 479.188,
+      "similarity": 0.996833,
+      "active": [
+        471.29,
+        478.79
+      ],
+      "lag": 56703,
+      "base": 470,
+      "samples": 384336,
+      "round": "雨后的阳光",
+      "card": "Setting Off",
+      "mic": 466.112,
+      "send": 479.267,
+      "change": "包括最后的 Goodbye, Stella. 在内，整段与通话历史一致。",
+      "history": {
+        "raw": "Sunshine after rain. I'll think of you and that little paw print every time. I'm so glad we met, my friend. Goodbye, Stella.",
+        "at": 512,
+        "rawSource": "C/WFTS-C-20261223-210840.mkv",
+        "rawTime": 512,
+        "hcall": null,
+        "seenIn": "C128"
+      },
+      "reply": "她说会把雨后的阳光带在身边，叫了 Alice 的名字，最后说保重，过些时候再聊。声音和历史都在。",
+      "localOnly": false,
+      "state": "一致",
+      "replyOnlyInHistory": false
+    }
+  ],
+  "entries": [
+    {
+      "episode": "C128",
+      "volume": "C128",
+      "source": "C/WFTS-C-20261223-210840.mkv",
+      "offset": 0,
+      "call": 479,
+      "number": 824,
+      "wav": "20261223-211016-049-4c723028.wav",
+      "text": "You built a station! What did you write in your notebook today?",
+      "queued": 95.347,
+      "start": 95.573,
+      "end": 99.012,
+      "similarity": 0.998633,
+      "active": [
+        95.71,
+        98.62
+      ],
+      "lag": 27517,
+      "base": 95,
+      "samples": 165040,
+      "round": "雨后的阳光",
+      "card": "Setting Off",
+      "mic": 90.705,
+      "send": 99.036,
+      "change": "station 后的感叹号变成句号。历史还多了一整句 I wrote a book today. 玩家录音里没有这句话。",
+      "history": {
+        "raw": "You built a station. What did you write in your notebook today? I wrote a book today.",
+        "at": 550,
+        "rawSource": "C/WFTS-C-20261223-210840.mkv",
+        "rawTime": 550,
+        "hcall": null,
+        "seenIn": "C128"
+      },
+      "reply": "她答了植物和土壤，接着问 Alice 的书写了什么。",
+      "localOnly": false,
+      "state": "用词有变化",
+      "replyOnlyInHistory": false
+    },
+    {
+      "episode": "C128",
+      "volume": "C128",
+      "source": "C/WFTS-C-20261223-210840.mkv",
+      "offset": 0,
+      "call": 479,
+      "number": 825,
+      "wav": "20261223-211056-222-15fb63d7.wav",
+      "text": "It's about you, Stella. A scientist on Gaia, and a space cat who prefers Earth's gravity.",
+      "queued": 135.521,
+      "start": 135.732,
+      "end": 141.546,
+      "similarity": 0.932871,
+      "active": [
+        135.85,
+        141.14
+      ],
+      "lag": 35160,
+      "base": 135,
+      "samples": 278448,
+      "localOffsets": [
+        {
+          "samples": 0,
+          "windows": 49
+        },
+        {
+          "samples": 589,
+          "windows": 7
+        }
+      ],
+      "shift": {
+        "rate": 48000,
+        "delay": 589,
+        "ms": 12.271,
+        "gapStart": 140.528708,
+        "gapEnd": 140.540979,
+        "rms": [
+          0.016793,
+          0.007295,
+          0.026261
+        ],
+        "early": {
+          "from": 0,
+          "to": 4.77,
+          "r": 0.998899
+        },
+        "late": {
+          "from": 4.83,
+          "to": 5.801,
+          "r": 0.999818
+        },
+        "adjusted": 135.7325,
+        "tail": 141.545771
+      },
+      "round": "雨后的阳光",
+      "card": "Setting Off",
+      "mic": 130.834,
+      "send": 141.615,
+      "change": "Stella 后的句号变成逗号，Gaia 后的逗号消失了。",
+      "history": {
+        "raw": "It's about you, Stella, a scientist on Gaia and a space cat who prefers Earth's gravity.",
+        "at": 546,
+        "rawSource": "C/WFTS-C-20261223-210840.mkv",
+        "rawTime": 546,
+        "hcall": null,
+        "seenIn": "C128"
+      },
+      "reply": "她笑说自己爬岩石倒是像只猫。她和太空猫都经历了些什么？",
+      "localOnly": false,
+      "state": "标点或大小写",
+      "replyOnlyInHistory": false
+    },
+    {
+      "episode": "C128",
+      "volume": "C128",
+      "source": "C/WFTS-C-20261223-210840.mkv",
+      "offset": 0,
+      "call": 479,
+      "number": 826,
+      "wav": "20261223-211143-015-cb8c121a.wav",
+      "text": "She leads you through the fog to the sea. You count crabs together. She eats one.",
+      "queued": 182.31,
+      "start": 182.534,
+      "end": 187.384,
+      "similarity": 0.997527,
+      "active": [
+        182.63,
+        186.98
+      ],
+      "lag": 25608,
+      "base": 182,
+      "samples": 232844,
+      "round": "雨后的阳光",
+      "card": "Setting Off",
+      "mic": 177.668,
+      "send": 187.444,
+      "change": "与通话历史一致。",
+      "history": {
+        "raw": "She leads you through the fog to the sea. You count crabs together. She eats one.",
+        "at": 537,
+        "rawSource": "C/WFTS-C-20261223-210840.mkv",
+        "rawTime": 537,
+        "hcall": null,
+        "seenIn": "C128"
+      },
+      "reply": "Stella 说会冲猫哈气，拦住它。又问它叫什么，会什么本领。",
+      "localOnly": false,
+      "state": "一致",
+      "replyOnlyInHistory": false
+    },
+    {
+      "episode": "C128",
+      "volume": "C128",
+      "source": "C/WFTS-C-20261223-210840.mkv",
+      "offset": 0,
+      "call": 479,
+      "number": 827,
+      "wav": "20261223-211237-051-4e3a2b7e.wav",
+      "text": "Her name's Echo. When she purrs beside your radio, I can hear it on Earth.",
+      "queued": 236.346,
+      "start": 236.563,
+      "end": 241.118,
+      "similarity": 0.996772,
+      "active": [
+        236.69,
+        240.71
+      ],
+      "lag": 27030,
+      "base": 236,
+      "samples": 218640,
+      "round": "雨后的阳光",
+      "card": "Setting Off",
+      "mic": 231.51,
+      "send": 241.191,
+      "change": "与通话历史一致。",
+      "history": {
+        "raw": "Her name's Echo. When she purrs beside your radio, I can hear it on Earth.",
+        "at": 528,
+        "rawSource": "C/WFTS-C-20261223-210840.mkv",
+        "rawTime": 528,
+        "hcall": null,
+        "seenIn": "C128"
+      },
+      "reply": "Stella 想象着 Echo 的小脸贴近收音机，又问 Alice 想给世界留下什么。",
+      "localOnly": false,
+      "state": "一致",
+      "replyOnlyInHistory": false
+    },
+    {
+      "episode": "C128",
+      "volume": "C128",
+      "source": "C/WFTS-C-20261223-210840.mkv",
+      "offset": 0,
+      "call": 479,
+      "number": 828,
+      "wav": "20261223-211447-984-bf6b62e2.wav",
+      "text": "I'd leave a recording of us, for someone eating dinner alone. Thank you for keeping me company, Stella.",
+      "queued": 367.278,
+      "start": 367.501,
+      "end": 373.598,
+      "similarity": 0.997852,
+      "active": [
+        367.64,
+        373.19
+      ],
+      "lag": 72045,
+      "base": 366,
+      "samples": 292656,
+      "round": "雨后的阳光",
+      "card": "Setting Off",
+      "mic": 363.159,
+      "send": 373.667,
+      "change": "us 后少了逗号。",
+      "history": {
+        "raw": "I'd leave a recording of us for someone eating dinner alone. Thank you for keeping me company, Stella.",
+        "at": 533,
+        "rawSource": "C/WFTS-C-20261223-210840.mkv",
+        "rawTime": 533,
+        "hcall": null,
+        "seenIn": "C128"
+      },
+      "reply": "她说，知道有人在那儿，哪怕只有声音，也会很不一样。",
+      "localOnly": false,
+      "state": "标点或大小写",
+      "replyOnlyInHistory": false
+    },
+    {
+      "episode": "C128",
+      "volume": "C128",
+      "source": "C/WFTS-C-20261223-210840.mkv",
+      "offset": 0,
+      "call": 479,
+      "number": 829,
+      "wav": "20261223-211532-091-0f771d6d.wav",
+      "text": "Leave a page from your notebook. Draw those glowing plants, sign your name, and put a little paw print beside it for Echo.",
+      "queued": 411.387,
+      "start": 411.601,
+      "end": 418.738,
+      "similarity": 0.90559,
+      "active": [
+        411.72,
+        418.34
+      ],
+      "lag": 28831,
+      "base": 411,
+      "samples": 342062,
+      "localOffsets": [
+        {
+          "samples": -538,
+          "windows": 4
+        },
+        {
+          "samples": 0,
+          "windows": 67
+        }
+      ],
+      "shift": {
+        "rate": 48000,
+        "delay": 538,
+        "ms": 11.208,
+        "gapStart": 412.061458,
+        "gapEnd": 412.072667,
+        "rms": [
+          0.052239,
+          0.001308,
+          0.03605
+        ],
+        "early": {
+          "from": 0,
+          "to": 0.43,
+          "r": 0.999689
+        },
+        "late": {
+          "from": 0.49,
+          "to": 7.126291666666667,
+          "r": 0.997578
+        },
+        "adjusted": 411.600646,
+        "tail": 418.738146
+      },
+      "round": "雨后的阳光",
+      "card": "Setting Off",
+      "mic": 406.407,
+      "send": 418.798,
+      "change": "历史把 Echo 写成了小写的 echo。",
+      "history": {
+        "raw": "Leave a page from your notebook. Draw those glowing plants, sign your name, and put a little paw print beside it for echo.",
+        "at": 525,
+        "rawSource": "C/WFTS-C-20261223-210840.mkv",
+        "rawTime": 525,
+        "hcall": null,
+        "seenIn": "C128"
+      },
+      "reply": "她说或许可以用小涂鸦代替 Echo 的签名。",
+      "localOnly": false,
+      "state": "标点或大小写",
+      "replyOnlyInHistory": false
+    },
+    {
+      "episode": "C128",
+      "volume": "C128",
+      "source": "C/WFTS-C-20261223-210840.mkv",
+      "offset": 0,
+      "call": 479,
+      "number": 830,
+      "wav": "20261223-211631-667-49a5d17b.wav",
+      "text": "Sunshine after rain. I'll think of you and that little paw print every time. I'm so glad we met, my friend. Goodbye, Stella.",
+      "queued": 470.968,
+      "start": 471.181,
+      "end": 479.188,
+      "similarity": 0.996833,
+      "active": [
+        471.29,
+        478.79
+      ],
+      "lag": 56703,
+      "base": 470,
+      "samples": 384336,
+      "round": "雨后的阳光",
+      "card": "Setting Off",
+      "mic": 466.112,
+      "send": 479.267,
+      "change": "包括最后的 Goodbye, Stella. 在内，整段与通话历史一致。",
+      "history": {
+        "raw": "Sunshine after rain. I'll think of you and that little paw print every time. I'm so glad we met, my friend. Goodbye, Stella.",
+        "at": 512,
+        "rawSource": "C/WFTS-C-20261223-210840.mkv",
+        "rawTime": 512,
+        "hcall": null,
+        "seenIn": "C128"
+      },
+      "reply": "她说会把雨后的阳光带在身边，叫了 Alice 的名字，最后说保重，过些时候再聊。声音和历史都在。",
+      "localOnly": false,
+      "state": "一致",
+      "replyOnlyInHistory": false
+    }
+  ],
+  "queueLag": [
+    {
+      "volume": "C128",
+      "count": 7,
+      "medianSeconds": 0.217
+    }
+  ],
+  "playerAudit": {
+    "spans": [
+      [
+        95.61,
+        98.91
+      ],
+      [
+        135.76,
+        141.43
+      ],
+      [
+        182.56,
+        187.27
+      ],
+      [
+        236.58,
+        241.01
+      ],
+      [
+        367.55,
+        373.49
+      ],
+      [
+        411.62,
+        418.63
+      ],
+      [
+        471.2,
+        479.07
+      ]
+    ],
+    "seconds": 616.832,
+    "sampleRate": 8000,
+    "channels": 2,
+    "windowMs": 10,
+    "mergeSeconds": 0.2,
+    "minimumPeak": 0
+  },
+  "unplayed": [],
+  "tails": [],
+  "silentTurns": [],
+  "after": [
+    {
+      "at": 505,
+      "label": "Stella 结束了 7 分 19 秒的通话",
+      "rawSource": "C/WFTS-C-20261223-210840.mkv",
+      "rawTime": 505,
+      "hcall": null
+    },
+    {
+      "at": 576,
+      "label": "Rocket 仍锁定，Setting Off 标为 Recent",
+      "rawSource": "C/WFTS-C-20261223-210840.mkv",
+      "rawTime": 576,
+      "hcall": null
+    },
+    {
+      "at": 600,
+      "label": "自动位 7h 9m 58s 和三份手动存档",
+      "rawSource": "C/WFTS-C-20261223-210840.mkv",
+      "rawTime": 600,
+      "hcall": null
+    }
+  ]
+}

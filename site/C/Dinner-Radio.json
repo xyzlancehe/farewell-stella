@@ -1,0 +1,825 @@
+{
+  "duration": 210.674,
+  "chapters": [
+    {
+      "name": "收音机",
+      "start": 0
+    },
+    {
+      "name": "搬家",
+      "start": 14.22
+    },
+    {
+      "name": "商店里的猫",
+      "start": 42.04
+    },
+    {
+      "name": "去海边",
+      "start": 52.535
+    },
+    {
+      "name": "太空猫",
+      "start": 73.69
+    },
+    {
+      "name": "回声",
+      "start": 94.959
+    },
+    {
+      "name": "给一个人吃晚饭的人",
+      "start": 117.889
+    },
+    {
+      "name": "小爪印",
+      "start": 153.659
+    },
+    {
+      "name": "雨后的阳光",
+      "start": 172.609
+    }
+  ],
+  "timeline": [
+    {
+      "start": 0.19,
+      "end": 2.92,
+      "who": "Stella",
+      "en": "when do you usually feel most alone, Alice?",
+      "zh": "Alice，你一般什么时候觉得最孤独？",
+      "source": 124,
+      "t": 117.18,
+      "id": "work"
+    },
+    {
+      "start": 3.37,
+      "end": 5.3,
+      "who": "Stella",
+      "en": "And how do you deal with it?",
+      "zh": "那时候你会怎么办？",
+      "source": 124,
+      "t": 120.36,
+      "id": "work"
+    },
+    {
+      "start": 5.796,
+      "end": 9.446,
+      "who": "Alice",
+      "en": "Eating dinner alone after work. I turn on the radio.",
+      "zh": "下班后，一个人吃晚饭的时候。我会打开收音机。",
+      "source": 124,
+      "t": 223.061,
+      "id": "r813"
+    },
+    {
+      "start": 9.98,
+      "end": 11.06,
+      "who": "Stella",
+      "en": "That's a good one.",
+      "zh": "这办法不错。",
+      "source": 125,
+      "t": 73.11,
+      "id": "radio"
+    },
+    {
+      "start": 11.06,
+      "end": 13.71,
+      "who": "Stella",
+      "en": "Music always helps fill the silence, doesn't it?",
+      "zh": "有音乐就没那么安静了，对吧？",
+      "source": 125,
+      "t": 74.19,
+      "id": "radio"
+    },
+    {
+      "start": 14.28,
+      "end": 17.22,
+      "who": "Stella",
+      "en": "Have you ever had to adjust to a completely new place?",
+      "zh": "你有没有过要适应一个全新环境的经历？",
+      "source": 125,
+      "t": 87.02,
+      "id": "home"
+    },
+    {
+      "start": 17.76,
+      "end": 21.2,
+      "who": "Stella",
+      "en": "Like moving to a different city or starting at a new school?",
+      "zh": "比如搬到另一座城市，或是转去一所新学校？",
+      "source": 125,
+      "t": 90.5,
+      "id": "home"
+    },
+    {
+      "start": 21.66,
+      "end": 23.93,
+      "who": "Stella",
+      "en": "How did you make it feel more like home?",
+      "zh": "你是怎么让那里更像家的？",
+      "source": 125,
+      "t": 94.4,
+      "id": "home"
+    },
+    {
+      "start": 24.6,
+      "end": 29.551,
+      "who": "Alice",
+      "en": "When I moved, I unpacked my coffee mug first. Same breakfast every day.",
+      "zh": "我搬家的时候，最先拆出来的是咖啡杯。每天吃一样的早餐。",
+      "source": 125,
+      "t": 111.255,
+      "id": "r814"
+    },
+    {
+      "start": 29.95,
+      "end": 33.17,
+      "who": "Stella",
+      "en": "Makes me think about what little things I've been holding onto here.",
+      "zh": "这让我想起，在这里我也有些舍不得放下的小东西。",
+      "source": 125,
+      "t": 129.83,
+      "id": "notebook"
+    },
+    {
+      "start": 33.42,
+      "end": 35.81,
+      "who": "Stella",
+      "en": "Probably my notebook and these silly notes",
+      "zh": "大概就是我的笔记本，还有那些傻乎乎的随笔，",
+      "source": 125,
+      "t": 133.3,
+      "id": "notebook"
+    },
+    {
+      "start": 35.81,
+      "end": 37.73,
+      "who": "Stella",
+      "en": "I've been jotting down about the planet.",
+      "zh": "我随手记下的关于这颗星球的点滴。",
+      "source": 125,
+      "t": 135.69,
+      "id": "notebook"
+    },
+    {
+      "start": 38.19,
+      "end": 41.18,
+      "who": "Stella",
+      "en": "It's my own version of a comfort object, I guess.",
+      "zh": "我想，这就是能让我安心的东西吧。",
+      "source": 125,
+      "t": 138.07,
+      "id": "notebook"
+    },
+    {
+      "start": 42.17,
+      "end": 44.95,
+      "who": "Stella",
+      "en": "makes me wonder, what's your favorite animal?",
+      "zh": "让我想问问，你最喜欢什么动物？",
+      "source": 126,
+      "t": 209.9,
+      "id": "animals"
+    },
+    {
+      "start": 45.65,
+      "end": 47.79,
+      "who": "Stella",
+      "en": "Any creatures you're particularly fond of?",
+      "zh": "有没有什么你特别喜欢的小动物？",
+      "source": 126,
+      "t": 213.38,
+      "id": "animals"
+    },
+    {
+      "start": 48.444,
+      "end": 51.759,
+      "who": "Alice",
+      "en": "Cats. There's one at the store. I'd better get going.",
+      "zh": "猫。商店里就有一只。我得走了。",
+      "source": 126,
+      "t": 232.799,
+      "id": "r819"
+    },
+    {
+      "start": 52.865,
+      "end": 56.415,
+      "who": "Stella",
+      "en": "So, Alice—where would you go if you could travel anywhere?",
+      "zh": "那么，Alice，要是去哪儿旅行都行，你会去哪儿？",
+      "source": 127,
+      "t": 341.66,
+      "id": "travel"
+    },
+    {
+      "start": 56.983,
+      "end": 60.173,
+      "who": "Alice",
+      "en": "The coast. It's only a short train ride from here.",
+      "zh": "海边。从这儿坐一小段火车就到了。",
+      "source": 127,
+      "t": 248.563,
+      "id": "r821"
+    },
+    {
+      "start": 60.595,
+      "end": 64.095,
+      "who": "Stella",
+      "en": "Did you used to go on field trips to the coast when you were in school,",
+      "zh": "你上学时，学校会组织去海边考察吗？",
+      "source": 127,
+      "t": 359.69,
+      "id": "ocean"
+    },
+    {
+      "start": 64.185,
+      "end": 67.255,
+      "who": "Stella",
+      "en": "or was it more of a family vacation spot for you?",
+      "zh": "还是说，你们一家人更常去那儿度假？",
+      "source": 127,
+      "t": 363.28,
+      "id": "ocean"
+    },
+    {
+      "start": 67.964,
+      "end": 72.994,
+      "who": "Alice",
+      "en": "School trips. We counted crabs. Anyway, I've got to go. Goodbye, Stella.",
+      "zh": "学校组织的。我们数了数螃蟹。总之，我得走了。再见，Stella。",
+      "source": 127,
+      "t": 379.544,
+      "id": "r823"
+    },
+    {
+      "start": 73.794,
+      "end": 75.984,
+      "who": "Stella",
+      "en": "What's your book about? I'm intrigued.",
+      "zh": "你的书写了什么？我很好奇。",
+      "source": 128,
+      "t": 118.02,
+      "id": "book"
+    },
+    {
+      "start": 76.731,
+      "end": 82.545,
+      "who": "Alice",
+      "en": "It's about you, Stella. A scientist on Gaia, and a space cat who prefers Earth's gravity.",
+      "zh": "写的是你，Stella。一个在盖亚做研究的科学家，还有一只更喜欢地球重力的太空猫。",
+      "source": 128,
+      "t": 135.732,
+      "id": "r825"
+    },
+    {
+      "start": 82.964,
+      "end": 85.344,
+      "who": "Stella",
+      "en": "So, what kind of adventures does this space cat",
+      "zh": "那么，在你的故事里，这只太空猫",
+      "source": 128,
+      "t": 159.16,
+      "id": "cat"
+    },
+    {
+      "start": 85.354,
+      "end": 87.354,
+      "who": "Stella",
+      "en": "have with me in your story?",
+      "zh": "跟我一起经历了什么样的冒险？",
+      "source": 128,
+      "t": 161.55,
+      "id": "cat"
+    },
+    {
+      "start": 87.454,
+      "end": 88.794,
+      "who": "Stella",
+      "en": "Anything exciting?",
+      "zh": "有刺激的事吗？",
+      "source": 128,
+      "t": 163.65,
+      "id": "cat"
+    },
+    {
+      "start": 89.473,
+      "end": 94.323,
+      "who": "Alice",
+      "en": "She leads you through the fog to the sea. You count crabs together. She eats one.",
+      "zh": "她带你穿过雾，走到海边。你们一起数螃蟹。她吃掉了一只。",
+      "source": 128,
+      "t": 182.534,
+      "id": "r826"
+    },
+    {
+      "start": 95.139,
+      "end": 97.299,
+      "who": "Stella",
+      "en": "What's the space cat's name, by the way?",
+      "zh": "对了，这只太空猫叫什么？",
+      "source": 128,
+      "t": 209.73,
+      "id": "crabs"
+    },
+    {
+      "start": 97.679,
+      "end": 99.959,
+      "who": "Stella",
+      "en": "And does she have any cool space powers,",
+      "zh": "她有什么厉害的太空超能力吗？",
+      "source": 128,
+      "t": 212.27,
+      "id": "crabs"
+    },
+    {
+      "start": 100.099,
+      "end": 102.649,
+      "who": "Stella",
+      "en": "or is she just really good at finding snacks?",
+      "zh": "还是说，她只不过特别会找零食？",
+      "source": 128,
+      "t": 214.69,
+      "id": "crabs"
+    },
+    {
+      "start": 103.347,
+      "end": 107.902,
+      "who": "Alice",
+      "en": "Her name's Echo. When she purrs beside your radio, I can hear it on Earth.",
+      "zh": "她叫 Echo。她在你的收音机旁打呼噜，我在地球上都能听见。",
+      "source": 128,
+      "t": 236.563,
+      "id": "r827"
+    },
+    {
+      "start": 108.449,
+      "end": 110.369,
+      "who": "Stella",
+      "en": "Echo, huh? That's perfect.",
+      "zh": "Echo，回声啊？太合适了。",
+      "source": 128,
+      "t": 249,
+      "id": "echo"
+    },
+    {
+      "start": 111.369,
+      "end": 114.299,
+      "who": "Stella",
+      "en": "I can almost imagine her little face next to my radio,",
+      "zh": "我几乎能想象出她的小脸凑在我的收音机旁，",
+      "source": 128,
+      "t": 251.92,
+      "id": "echo"
+    },
+    {
+      "start": 114.319,
+      "end": 117.279,
+      "who": "Stella",
+      "en": "just purring away like she's trying to broadcast back to Earth.",
+      "zh": "呼噜呼噜地响着，像在努力把声音传回地球。",
+      "source": 128,
+      "t": 254.87,
+      "id": "echo"
+    },
+    {
+      "start": 118.139,
+      "end": 120.289,
+      "who": "Stella",
+      "en": "That's actually kind of beautiful.",
+      "zh": "想想还真美。",
+      "source": 128,
+      "t": 258.73,
+      "id": "echo"
+    },
+    {
+      "start": 120.729,
+      "end": 123.369,
+      "who": "Stella",
+      "en": "Makes me wonder—if you could leave any kind of lasting impression",
+      "zh": "这让我想到，如果能给这个世界或人类",
+      "source": 128,
+      "t": 261.32,
+      "id": "echo"
+    },
+    {
+      "start": 123.379,
+      "end": 127.049,
+      "who": "Stella",
+      "en": "on the world or humanity, what would it be?",
+      "zh": "留下一个长久的印记，你会想留下什么？",
+      "source": 128,
+      "t": 263.97,
+      "id": "echo"
+    },
+    {
+      "start": 127.865,
+      "end": 133.962,
+      "who": "Alice",
+      "en": "I'd leave a recording of us, for someone eating dinner alone. Thank you for keeping me company, Stella.",
+      "zh": "我想留下一段咱俩的录音，给独自吃晚饭的人听。谢谢你陪着我，Stella。",
+      "source": 128,
+      "t": 367.501,
+      "id": "r828"
+    },
+    {
+      "start": 134.619,
+      "end": 136.979,
+      "who": "Stella",
+      "en": "That's... really touching.",
+      "zh": "这……真的很打动我。",
+      "source": 128,
+      "t": 379.59,
+      "id": "company"
+    },
+    {
+      "start": 137.269,
+      "end": 140.469,
+      "who": "Stella",
+      "en": "Knowing someone's there, even through just sound,",
+      "zh": "知道有人在那儿，哪怕只是听见声音，",
+      "source": 128,
+      "t": 382.24,
+      "id": "company"
+    },
+    {
+      "start": 140.729,
+      "end": 141.909,
+      "who": "Stella",
+      "en": "it makes a difference.",
+      "zh": "也会很不一样。",
+      "source": 128,
+      "t": 385.7,
+      "id": "company"
+    },
+    {
+      "start": 142.679,
+      "end": 145.959,
+      "who": "Stella",
+      "en": "What about me? Leaving something here on Gaia...",
+      "zh": "那我呢？在盖亚留点什么……",
+      "source": 128,
+      "t": 387.65,
+      "id": "company"
+    },
+    {
+      "start": 146.429,
+      "end": 149.189,
+      "who": "Stella",
+      "en": "maybe a little marker with my name,",
+      "zh": "也许是块写着我名字的小牌子，",
+      "source": 128,
+      "t": 391.4,
+      "id": "company"
+    },
+    {
+      "start": 149.199,
+      "end": 151.629,
+      "who": "Stella",
+      "en": "or some notes about the plants I've found?",
+      "zh": "或者一些关于我发现的植物的笔记？",
+      "source": 128,
+      "t": 394.17,
+      "id": "company"
+    },
+    {
+      "start": 152.019,
+      "end": 152.979,
+      "who": "Stella",
+      "en": "What do you think?",
+      "zh": "你觉得呢？",
+      "source": 128,
+      "t": 396.99,
+      "id": "company"
+    },
+    {
+      "start": 153.98,
+      "end": 161.117,
+      "who": "Alice",
+      "en": "Leave a page from your notebook. Draw those glowing plants, sign your name, and put a little paw print beside it for Echo.",
+      "zh": "留下笔记本里的一页吧。画上那些会发光的植物，签上你的名字，再在旁边给 Echo 添个小爪印。",
+      "source": 128,
+      "t": 411.601,
+      "id": "r829"
+    },
+    {
+      "start": 161.734,
+      "end": 164.664,
+      "who": "Stella",
+      "en": "I like that idea. It's a sweet little memorial.",
+      "zh": "我喜欢这个主意。多温馨的小纪念啊。",
+      "source": 128,
+      "t": 424.71,
+      "id": "paw"
+    },
+    {
+      "start": 165.379,
+      "end": 167.939,
+      "who": "Stella",
+      "en": "Though I'll have to improvise the paw print—",
+      "zh": "不过那个爪印，我得临时想想办法——",
+      "source": 128,
+      "t": 433.29,
+      "id": "paw"
+    },
+    {
+      "start": 168.099,
+      "end": 171.929,
+      "who": "Stella",
+      "en": "maybe just a little doodle will have to stand in for Echo's contribution.",
+      "zh": "也许只能随手画一个，就算是 Echo 的那份心意。",
+      "source": 128,
+      "t": 436.01,
+      "id": "paw"
+    },
+    {
+      "start": 172.849,
+      "end": 175.279,
+      "who": "Stella",
+      "en": "What's your favorite kind of weather or climate?",
+      "zh": "你最喜欢什么样的天气或气候？",
+      "source": 128,
+      "t": 445.59,
+      "id": "weather"
+    },
+    {
+      "start": 175.439,
+      "end": 177.409,
+      "who": "Stella",
+      "en": "Do you prefer somewhere warm and sunny,",
+      "zh": "你更喜欢温暖晴朗的地方，",
+      "source": 128,
+      "t": 448.18,
+      "id": "weather"
+    },
+    {
+      "start": 177.419,
+      "end": 179.729,
+      "who": "Stella",
+      "en": "or maybe cooler and more rainy?",
+      "zh": "还是再凉一点、雨水更多的地方？",
+      "source": 128,
+      "t": 450.16,
+      "id": "weather"
+    },
+    {
+      "start": 180.475,
+      "end": 188.482,
+      "who": "Alice",
+      "en": "Sunshine after rain. I'll think of you and that little paw print every time. I'm so glad we met, my friend. Goodbye, Stella.",
+      "zh": "雨后的阳光。每次看到，我都会想起你和那个小爪印。真高兴能认识你，我的朋友。再见，Stella。",
+      "source": 128,
+      "t": 471.181,
+      "id": "r830"
+    },
+    {
+      "start": 194.144,
+      "end": 195.814,
+      "who": "Stella",
+      "en": "Sunshine after rain...",
+      "zh": "雨后的阳光……",
+      "source": 128,
+      "t": 484.85,
+      "id": "bye"
+    },
+    {
+      "start": 196.104,
+      "end": 197.724,
+      "who": "Stella",
+      "en": "that's a perfect image.",
+      "zh": "多美的画面。",
+      "source": 128,
+      "t": 486.81,
+      "id": "bye"
+    },
+    {
+      "start": 197.914,
+      "end": 199.344,
+      "who": "Stella",
+      "en": "I'll carry it with me.",
+      "zh": "我会把它带在身边。",
+      "source": 128,
+      "t": 488.62,
+      "id": "bye"
+    },
+    {
+      "start": 200.274,
+      "end": 202.414,
+      "who": "Stella",
+      "en": "I'm so glad we met too, Alice.",
+      "zh": "我也很高兴认识你，Alice。",
+      "source": 128,
+      "t": 490.98,
+      "id": "bye"
+    },
+    {
+      "start": 202.684,
+      "end": 206.054,
+      "who": "Stella",
+      "en": "I'll keep exploring and call you if I find anything interesting.",
+      "zh": "我会继续探索，发现什么有趣的事就给你打电话。",
+      "source": 128,
+      "t": 493.39,
+      "id": "bye"
+    },
+    {
+      "start": 206.404,
+      "end": 208.484,
+      "who": "Stella",
+      "en": "Take care, and I'll talk to you soon.",
+      "zh": "保重，回头再聊。",
+      "source": 128,
+      "t": 497.11,
+      "id": "bye"
+    }
+  ],
+  "cuts": [
+    {
+      "start": 0,
+      "source": "WFTS-C-20261223-190155.mkv",
+      "from": 116.99,
+      "to": 122.6,
+      "r": 0.99995
+    },
+    {
+      "start": 5.675,
+      "source": "WFTS-C-20261223-190155.mkv",
+      "from": 222.94,
+      "to": 226.9,
+      "r": 0.99996
+    },
+    {
+      "start": 9.7,
+      "source": "WFTS-C-20261223-191726.mkv",
+      "from": 72.83,
+      "to": 76.89,
+      "r": 0.99996
+    },
+    {
+      "start": 14.22,
+      "source": "WFTS-C-20261223-191726.mkv",
+      "from": 86.96,
+      "to": 97.06,
+      "r": 0.99998
+    },
+    {
+      "start": 24.385,
+      "source": "WFTS-C-20261223-191726.mkv",
+      "from": 111.04,
+      "to": 116.37,
+      "r": 0.99997
+    },
+    {
+      "start": 29.78,
+      "source": "WFTS-C-20261223-191726.mkv",
+      "from": 129.66,
+      "to": 141.46,
+      "r": 0.99993
+    },
+    {
+      "start": 42.04,
+      "source": "WFTS-C-20261223-193204.mkv",
+      "from": 209.77,
+      "to": 215.94,
+      "r": 0.99997
+    },
+    {
+      "start": 48.275,
+      "source": "WFTS-C-20261223-193204.mkv",
+      "from": 232.63,
+      "to": 236.43,
+      "r": 0.99998
+    },
+    {
+      "start": 52.535,
+      "source": "WFTS-C-20261223-194844.mkv",
+      "from": 341.33,
+      "to": 345.31,
+      "r": 0.99995
+    },
+    {
+      "start": 56.58,
+      "source": "WFTS-C-20261223-194844.mkv",
+      "from": 248.16,
+      "to": 251.99,
+      "r": 0.99991
+    },
+    {
+      "start": 60.475,
+      "source": "WFTS-C-20261223-194844.mkv",
+      "from": 359.57,
+      "to": 366.68,
+      "r": 0.99995
+    },
+    {
+      "start": 67.65,
+      "source": "WFTS-C-20261223-194844.mkv",
+      "from": 379.23,
+      "to": 384.81,
+      "r": 0.99991
+    },
+    {
+      "start": 73.69,
+      "source": "WFTS-C-20261223-210840.mkv",
+      "from": 117.916,
+      "to": 120.61,
+      "r": 0.99991
+    },
+    {
+      "start": 76.449,
+      "source": "WFTS-C-20261223-210840.mkv",
+      "from": 135.45,
+      "to": 141.74,
+      "r": 0.99988
+    },
+    {
+      "start": 82.804,
+      "source": "WFTS-C-20261223-210840.mkv",
+      "from": 159,
+      "to": 165.33,
+      "r": 0.99989
+    },
+    {
+      "start": 89.199,
+      "source": "WFTS-C-20261223-210840.mkv",
+      "from": 182.26,
+      "to": 187.56,
+      "r": 0.99988
+    },
+    {
+      "start": 94.959,
+      "source": "WFTS-C-20261223-210840.mkv",
+      "from": 209.55,
+      "to": 217.53,
+      "r": 0.9999
+    },
+    {
+      "start": 103.004,
+      "source": "WFTS-C-20261223-210840.mkv",
+      "from": 236.22,
+      "to": 241.28,
+      "r": 0.9999
+    },
+    {
+      "start": 108.129,
+      "source": "WFTS-C-20261223-210840.mkv",
+      "from": 248.68,
+      "to": 257.98,
+      "r": 0.99989
+    },
+    {
+      "start": 117.889,
+      "source": "WFTS-C-20261223-210840.mkv",
+      "from": 258.48,
+      "to": 267.95,
+      "r": 0.99992
+    },
+    {
+      "start": 127.424,
+      "source": "WFTS-C-20261223-210840.mkv",
+      "from": 367.06,
+      "to": 373.89,
+      "r": 0.9999
+    },
+    {
+      "start": 134.319,
+      "source": "WFTS-C-20261223-210840.mkv",
+      "from": 379.29,
+      "to": 398.17,
+      "r": 0.99985
+    },
+    {
+      "start": 153.659,
+      "source": "WFTS-C-20261223-210840.mkv",
+      "from": 411.28,
+      "to": 418.96,
+      "r": 0.99994
+    },
+    {
+      "start": 161.404,
+      "source": "WFTS-C-20261223-210840.mkv",
+      "from": 424.38,
+      "to": 428.09,
+      "r": 0.99982
+    },
+    {
+      "start": 165.179,
+      "source": "WFTS-C-20261223-210840.mkv",
+      "from": 433.09,
+      "to": 440.06,
+      "r": 0.99992
+    },
+    {
+      "start": 172.609,
+      "source": "WFTS-C-20261223-210840.mkv",
+      "from": 445.35,
+      "to": 452.68,
+      "r": 0.99993
+    },
+    {
+      "start": 180.004,
+      "source": "WFTS-C-20261223-210840.mkv",
+      "from": 470.71,
+      "to": 501.38,
+      "r": 0.99986
+    }
+  ],
+  "sha256": "b230b11ca222cbc32d23d07759e9daa274b64c7ad3c6715e5a4b196db5546f7c"
+}

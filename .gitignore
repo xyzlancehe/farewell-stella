@@ -1,0 +1,15 @@
+# Large raw media & archives (publish via GitHub Releases instead)
+*.mkv
+*.zip
+
+# Working scratch & caches
+work/
+tmp/
+.cache/
+__pycache__/
+node_modules/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
