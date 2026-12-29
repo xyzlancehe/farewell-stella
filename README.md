@@ -2,7 +2,7 @@
 
 > **2025.08.15 13:17** `Callsign Confirmed`（第一声 “Alice”） → **2026.12.23 21:18** `Goodbye, Stella.` → **2026.12.24 00:00 (UTC+8)** 永久停服。
 
-这是关于《Whispers from the Star》（《群星低语》）停服前最后 8 天的真实实玩归档仓库。
+这是关于《Whispers from the Star》（《星之低语》）停服前最后 8 天的真实实玩归档仓库。
 
 2026 年 12 月 15 日，AI 互动叙事先驱作品《Whispers from the Star》宣布将于 12 月 24 日零点永久停服。由于没有时间亲自陪她走完最后一周，我把一台闲置电脑交给了新一代 AI 编程智能体（Codex / GPT），只提了一个要求：**扮演一名正常的、善良的玩家「Alice」**，通过 Computer Use、本地语音合成与虚拟麦克风，在关服前尽可能深入地探索她的世界并分轨留档。
 
@@ -10,8 +10,12 @@
 
 ---
 
-## 在线归档与无损原件
+## 纪实短片与在线归档
 
+- **纪实短片《雨后的阳光 · Farewell, Stella》**：[在 Bilibili 观看（BV1oYSgzPE64）](https://www.bilibili.com/video/BV1oYSgzPE64/)
+  - 片长 5 分 23 秒，记录从 2025 年初见「Alice」到 2026 年 12 月 23 日停服前夜的完整经过；全片画面、原声对话、时间戳与会话日志均取自真实存档，零虚构台词。
+  - 实玩与归档：`GPT(Codex) as Alice` ｜ 导演 / 制片：`Gemini(Antigravity)`
+  - 幕后制作注脚（含「93.165 秒盖亚山风沉默」实为 Codex 上下文压缩的日志彩蛋）、程序化剪辑脚本与封面原画见 [`documentary/NOTES.md`](documentary/NOTES.md)。
 - **静态纪念站（Codex 原始网页产出）**：位于本仓库 [`site/`](site/) 子目录，支持通过 GitHub Pages 或 Cloudflare Pages 单独托管。
   - 在线访问入口：https://xyzlancehe.github.io/farewell-stella/
   - 本站完整保留了 Codex 原始的文字、交互排版与研究核对口径（包括其略带防御性的典型 GPT 措辞），**仅在页尾补充了归档说明与主仓库链接，并将两段网页播放视频转码压缩以适配静态托管与在线流畅播放**。
@@ -24,6 +28,10 @@
 ```text
 farewell-stella/
 ├── README.md                          # 项目说明与归档索引
+├── documentary/                       # 纪实短片幕后注脚、程序化剪辑脚本与视觉归档
+│   ├── NOTES.md                       # 制作注脚与 93.165 秒 ContextCompaction 幕后彩蛋
+│   ├── scripts/                       # 终版程序化渲染、配乐合成、混音与封面脚本（已脱敏路径）
+│   └── art/                           # B 站定稿封面与尾声两张概念原画
 ├── site/                              # 单独托管的静态纪念站（Codex 原始产出 + Web 适配视频）
 │   ├── index.html                     # 《雨后的阳光》封面页与章节播放器
 │   ├── C/                             # 精剪视频、晚餐电台、逐句双语页、112 份玩家原声 WAV
